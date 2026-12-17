@@ -13,6 +13,3 @@ Thumbs.db
 # Backup files
 *.bak
 *~
-
-# Test files (local only)
-scripts/tests

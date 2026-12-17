@@ -76,15 +76,6 @@ source(modDirectory .. "scripts/adapters/RmObjectStorageAdapter.lua")
 
 source(modDirectory .. "scripts/console/RmFreshConsole.lua")
 
--- =============================================================================
--- TESTING (conditional - delete tests/ folder for production)
--- =============================================================================
-
-local testRunnerPath = modDirectory .. "scripts/tests/RmTestRunner.lua"
-if fileExists(testRunnerPath) then
-    source(testRunnerPath)
-end
-
 
 -- Get logger for specialization registration
 local Log = RmLogging.getLogger("Fresh")
