@@ -8,36 +8,28 @@
     </title>
     <description>
         <en><![CDATA[
-Fresh adds shelf life to your products - crops age over time and will spoil if not sold or used!
+Fresh adds shelf life to crops and products: stock ages from the moment it comes in, and spoils if you do not sell or use it in time.
 
-Your harvested crops, processed goods, and baled forage now have realistic shelf lives - leafy vegetables spoil quickly, while grains and canned products last much longer. Customize shelf lives via the Fresh Menu!
-
-Fresh Menu (Right Shift+F):
-- Overview: see all perishables with their oldest ages
-- Product Details: per-storage age breakdown with freshness buckets
-- Storage Details: per-product breakdown with age distribution and category filter
-- Loss Statistics: track what you've lost and when
-- Shelf Life: effective shelf life per storage class
-- Settings: customize shelf lives and storage class benefits
-
-Storage Classes:
-- Storages auto-classified: Exposed, Sheltered, Indoor, Cooled, Frozen, Disabled
-- Better storage = slower spoilage. Override per-storage in Settings
-- Bales, pallets, and parked vehicles under a roof age as Sheltered; covered loads follow their tarp
-- Storage class icons in HUD, tables, and loss log
+Every new load of a product is a batch with its own age, and the oldest stock leaves first. How fast a product ages depends on what it is and where it is kept: fresh produce and milk spoil first, grain keeps far longer, and canned goods keep longest. The Fresh Menu (Right Shift+F) shows what is about to expire, where it is, and what you have lost.
 
 Features:
-- Difficulty presets (Very Easy/Easy/Normal/Hard) or Custom per-product control
-- Configure any product (basegame, DLCs, maps/mods)
-- External config to override shelf life for any crop (update-safe, no mod edits)
-- Configurable warning threshold (6h/12h/24h/48h/72h)
-- Age distribution bars (color-coded freshness)
-- 100+ products with realistic shelf lives, 130+ non-expiring pre-configured
-- Vehicles, bales, silos, productions, husbandries tracked
-- Oldest items retrieved first (FIFO), daily loss notifications
-- Multiplayer support (server-authoritative)
+- Ready-made shelf lives for base game and DLC crops and products
+- Storage classes: storages are detected as Exposed, Sheltered, Indoor, or Cooled, and better storage slows aging
+- Bales, pallets, big bags, and parked trailers under a building roof age as Sheltered; a covered load ages as Sheltered while its tarp is closed
+- Difficulty presets (Very Easy, Easy, Normal, Hard), or Custom to set each product's shelf life and how much storage can help it
+- Multiplayer support: the server ages all stock, and the host or an admin changes the settings
 
-Documentation: https://github.com/rittermod/FS25_Fresh
+Credits:
+- Menu and storage class icons from Lucide (ISC license)
+- Translations: Italian by FirenzeIT, German by Roleplayboy, Ukrainian by sava4903-coder
+
+Notes:
+- Crops added by maps and mods do not expire until you give them a shelf life
+- Loose piles on the ground do not age
+- A silo extension keeps its own stock, separate from its silo
+
+Docs: https://rittermod.github.io/FS25_Fresh/
+Source: https://github.com/rittermod/FS25_Fresh
 
 Changelog:
 
