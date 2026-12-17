@@ -14,19 +14,16 @@ Every new load of a product is a batch with its own age, and the oldest stock le
 
 Features:
 - Ready-made shelf lives for base game and DLC crops and products
+- Stock ages in vehicles, bales, pallets, big bags, silos, production points, animal buildings, and object storages
 - Storage classes: storages are detected as Exposed, Sheltered, Indoor, or Cooled, and better storage slows aging
 - Bales, pallets, big bags, and parked trailers under a building roof age as Sheltered; a covered load ages as Sheltered while its tarp is closed
+- Oldest stock leaves storage first, and a load keeps its age when you move it
+- A warning when stock is about to expire, with an adjustable threshold
 - Difficulty presets (Very Easy, Easy, Normal, Hard), or Custom to set each product's shelf life and how much storage can help it
 - Multiplayer support: the server ages all stock, and the host or an admin changes the settings
 
-Credits:
-- Menu and storage class icons from Lucide (ISC license)
-- Translations: Italian by FirenzeIT, German by Roleplayboy, Ukrainian by sava4903-coder
-
 Notes:
 - Crops added by maps and mods do not expire until you give them a shelf life
-- Loose piles on the ground do not age
-- A silo extension keeps its own stock, separate from its silo
 
 Docs: https://rittermod.github.io/FS25_Fresh/
 Source: https://github.com/rittermod/FS25_Fresh
